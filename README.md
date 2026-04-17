@@ -130,5 +130,5 @@ function genereaza() {
 }
 </script>
 
-</body>
+</body> 
 </html>
